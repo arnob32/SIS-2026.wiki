@@ -16,4 +16,4 @@ The Context Map defines the relationships between the Bounded Contexts using Ver
 
 *Legend: U/D = Upstream/Downstream, OHS = Open Host Service, PL = Published Language, Pub/Sub = Publisher/Subscriber.*
 
-![Context Map](docs/context-map.png)
+<img width="2000" height="1626" alt="context-map" src="https://github.com/user-attachments/assets/f60c9d62-fac9-4eee-b65a-da3a53e5109d" />
