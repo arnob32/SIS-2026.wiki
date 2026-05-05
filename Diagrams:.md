@@ -1,6 +1,19 @@
-# DDD - Bounded Contexts : 
-In Domain-Driven Design, a Bounded Context is a logical boundary within which a specific domain model is defined and consistently applied.Each bounded context represents a distinct part of the system.
+### Bounded Contexts
 
+Instead of a monolithic data model, the system is divided into **Bounded Contexts**. Each Bounded Context acts as a microservice boundary.
 
-#  Context Mapping : 
-Context Mapping defines how these bounded contexts interact and communicate with each other. It specifies relationships between services, such as how data is shared, how APIs are used, and how dependencies are managed
+1. **Identity & Access Management (IAM) Context:** Manages user registration, authentication, and platform-wide role assignment.
+2. **Issue Reporting Context (Core Domain):** Handles the creation, validation, categorisation, and media storage of road condition reports.
+3. **Maintenance Dispatch Context (Core Domain):** Responsible for taking verified reports and assigning them to workforce teams, tracking the physical repair progress.
+4. **Notification Context (Generic Subdomain):** Sends emails and alerts based on domain events.
+5. **Analytics Context (Generic Subdomain):** Aggregates data for dashboards.
+
+---
+
+### Context Map (Vernon's Notation)
+
+The Context Map defines the relationships between the Bounded Contexts using Vernon's notation.
+
+*Legend: U/D = Upstream/Downstream, OHS = Open Host Service, PL = Published Language, Pub/Sub = Publisher/Subscriber.*
+
+![Context Map](docs/context-map.png)
