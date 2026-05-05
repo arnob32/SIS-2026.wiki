@@ -9,18 +9,6 @@ photos and descriptions via a web application. Reports are automatically forward
 responsible municipal authority, which reviews, prioritises, and resolves them. Citizens can track
 the status of their reports and provide feedback after resolution.
 
-The platform is implemented as a **microservice architecture** using **Java** and the **Spring
-framework**. The following patterns and technologies are used:
-
-- **Microservice architecture** — the system is decomposed into independently deployable services
-- **API Gateway pattern** — a single entry point routes requests to downstream services
-- **Domain-Driven Design (DDD)** — bounded contexts define service boundaries
-- **RESTful APIs** — synchronous HTTP communication between services and clients
-- **Spring Boot** — application framework for each microservice
-- **Spring Security + JWT** — authentication and authorisation
-- **Spring Data JPA + PostgreSQL** — persistent storage per service
-- **Docker + Docker Compose** — containerisation and local orchestration
-- **Spring Cloud (Eureka, Gateway)** — service discovery and API gateway
 
 ## Functionality
 
