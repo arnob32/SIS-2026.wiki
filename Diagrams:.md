@@ -13,7 +13,5 @@ Instead of a monolithic data model, the system is divided into **Bounded Context
 ### Context Map (Vernon's Notation)
 
 The Context Map defines the relationships between the Bounded Contexts using Vernon's notation.
-
-<img width="1200" height="1049" alt="Conext_mapping" src="https://github.com/user-attachments/assets/ee81b6cf-cb17-4d67-936e-2e8b9208e115" />
-
+<img width="608" height="520" alt="ContextMapping" src="https://github.com/user-attachments/assets/0f49ec1e-248f-49f4-849d-cd5f851ce62b" />
 
