@@ -14,8 +14,6 @@ Instead of a monolithic data model, the system is divided into **Bounded Context
 
 The Context Map defines the relationships between the Bounded Contexts using Vernon's notation.
 
-*Legend: U/D = Upstream/Downstream, OHS = Open Host Service, PL = Published Language, Pub/Sub = Publisher/Subscriber.*
-
-<img width="640" height="517" alt="context-map" src="https://github.com/user-attachments/assets/d9060543-3803-4d9a-9c99-e4e7f4501602" />
+<img width="1200" height="1049" alt="Conext_mapping" src="https://github.com/user-attachments/assets/ee81b6cf-cb17-4d67-936e-2e8b9208e115" />
 
 
