@@ -94,7 +94,6 @@ An immutable log entry recording each status transition on a report, including w
 change and when.
 
 #### Domain Model Diagram
-<img width="1480" height="1545" alt="Diagram" src="https://github.com/user-attachments/assets/aa37300f-e0fd-48b6-8dc1-ec5472e5da4b" />
 
 
 
