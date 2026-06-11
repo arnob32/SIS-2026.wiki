@@ -109,7 +109,7 @@ A citizen's rating (1–5) and optional comment submitted after their report has
 An immutable log entry recording each status transition on a report, including who triggered the
 change and when.
 
-#### Domain Model Diagram
+### Domain Model Diagram
 <img width="1368" height="1544" alt="Diagram" src="https://github.com/user-attachments/assets/850134be-8e65-438c-a19b-d28b552eb163" />
 
 ### Bounded Contexts
