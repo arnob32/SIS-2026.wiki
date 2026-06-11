@@ -114,7 +114,7 @@ Tracks report status transitions.
 
 ### Domain Model Diagram
 
-![Domain Model](images/domain-model.png)
+<img src="https://github.com/arnob32/SIS-2026/blob/main/wiki_images/Domain%20model.png" />
 
 ### Bounded Contexts
 
@@ -128,7 +128,7 @@ Tracks report status transitions.
 
 ### Context Map
 
-![Context Map](images/context-map.png)
+<img width="608" height="520" alt="ContextMapping" src="" />
 
 ---
 
