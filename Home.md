@@ -1,5 +1,5 @@
 
-<img width="1368" height="1544" alt="Diagram" src="https://github.com/user-attachments/assets/850134be-8e65-438c-a19b-d28b552eb163" />
+
 Welcome to the SIS-2026 wiki!
 # Citizen-based Road Condition Monitoring
 
@@ -96,6 +96,7 @@ An immutable log entry recording each status transition on a report, including w
 change and when.
 
 #### Domain Model Diagram
+<img width="1368" height="1544" alt="Diagram" src="https://github.com/user-attachments/assets/850134be-8e65-438c-a19b-d28b552eb163" />
 
 
 
