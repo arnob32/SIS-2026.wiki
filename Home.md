@@ -11,6 +11,20 @@ photos and descriptions via a web application. Reports are automatically forward
 responsible municipal authority, which reviews, prioritises, and resolves them. Citizens can track
 the status of their reports and provide feedback after resolution.
 
+### Patterns and Technologies
+
+- Microservice Architecture
+- Domain-Driven Design (DDD)
+- API Gateway Pattern
+- RESTful APIs
+- Spring Boot
+- Spring Security + JWT
+- Spring Data JPA
+- PostgreSQL
+- Docker & Docker Compose
+- Spring Cloud Gateway
+- Eureka Service Discovery
+
 
 ## Functionality
 
