@@ -26,7 +26,23 @@ The platform aims to improve road safety, reduce response times for infrastructu
 
 ### Functional Requirements
 
-[Your FR-01 to FR-12 table]
+
+| ID | Name | Description | Priority | Actors |
+|----|------|-------------|----------|---------|
+| FR-01 | User registration | Citizens can create an account by providing their name, email, and password. Accounts are verified via email confirmation. Registered users can log in and manage their profile. | High | Citizen |
+| FR-02 | Submit road report | Authenticated users can submit a report by uploading a photo, entering a description, and specifying the location. The report is persisted and a confirmation is shown to the user. | High | Citizen |
+| FR-03 | Capture location data | The platform captures GPS coordinates for each report, either automatically via the device or by allowing the user to pin a location on a map. Location data is stored alongside the report. | High | Citizen, System |
+| FR-04 | Categorise report | Users must classify their report into a predefined category (e.g. pothole, broken traffic light, missing signage, damaged guardrail). Categories are maintained by administrators. | High | Citizen, Administrator |
+| FR-05 | Notify authority | Upon submission of a report, the system automatically sends a notification to the responsible authority, including a link to the report and a summary of its content. | High | System, Authority |
+| FR-06 | Process and prioritise report | Authority staff can review incoming reports, update their category, set a priority level, and assign the report to a responsible team or individual for resolution. | High | Authority |
+| FR-07 | View report status | Registered users can view the current status of their submitted reports (submitted, under review, in progress, resolved). Status changes are shown in the report detail view. | High | Citizen |
+| FR-08 | Submit feedback | After a report has been marked as resolved, the submitting citizen can provide a rating and comment on the quality of the resolution. | Medium | Citizen |
+| FR-09 | Receive status notifications | Users are automatically notified by email when the status of one of their reports changes. Users can opt out of notifications in their account settings. | Medium | Citizen, System |
+| FR-10 | Statistical analysis | The platform provides a dashboard for authorities showing aggregated statistics: reports by category, average resolution time, open vs. resolved ratio, and geographic distribution. | Medium | Authority, Administrator |
+| FR-11 | Manage report categories | Administrators can create, rename, and deactivate report categories. Deactivated categories remain linked to existing reports but are unavailable for new submissions. | Low | Administrator |
+| FR-12 | User account management | Administrators can view, deactivate, or delete user accounts. Deactivated accounts cannot log in but their submitted reports remain visible in the system. | Low | Administrator |
+
+---
 
 ### Domain Concepts
 
