@@ -128,7 +128,7 @@ Tracks report status transitions.
 
 ### Context Map
 
-<img width="608" height="520" alt="ContextMapping" src="" />
+<img src="https://github.com/arnob32/SIS-2026/blob/main/wiki_images/context_map.png" />
 
 ---
 
