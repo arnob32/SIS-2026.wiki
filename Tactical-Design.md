@@ -1,1 +1,2 @@
 Tactical Design is the process of translating strategic goals into practical and actionable solutions. It focuses on creating specific plans, structures, and methods that bridge the gap between high-level strategy and day-to-day execution. Tactical design ensures that resources, processes, and activities are organized effectively to achieve desired objectives efficiently.
+<img width="1149" height="1369" alt="user_service_tactical" src="https://github.com/user-attachments/assets/27bee268-53a3-487e-ba62-390313db7df4" />
