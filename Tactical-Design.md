@@ -65,11 +65,14 @@ Value objects are immutable. They have no identity of their own and are defined 
 * updateUser(id, name, phone, city) : User 
 * deactivateUser(id) : void
 * deleteUser(id) : void 
-### 5. Adapter — RestClient:The outbound communication adapter. It sends domain events to external microservices via synchronous HTTP POST calls. In the diagram, this is shown with dashed arrows — meaning REST API communication over HTTP. Solid lines in the diagram show internal in-process method calls.
+### 5. Adapter — RestClient:
+The outbound communication adapter. It sends domain events to external microservices via synchronous HTTP POST calls. In the diagram, this is shown with dashed arrows — meaning REST API communication over HTTP. Solid lines in the diagram show internal in-process method calls.
 
 * postUserRegistered(event) : void — Sends the UserRegisteredEvent as a JSON request body to POST /api/users/registered on the Notification Service.
 * postUserDeactivated(event) : void — Sends the UserDeactivatedEvent as a JSON request body to POST /api/users/deactivated on the Notification Service.
-### 6. Domain Events (Payloads): Domain events are published when something significant happens inside the User Service. They are sent as HTTP POST request bodies to external services via the RestClient adapter. The diagram labels them as «Payload (Request Body)» because they are serialized to JSON and delivered over HTTP.
+
+### 6. Domain Events (Payloads):
+Domain events are published when something significant happens inside the User Service. They are sent as HTTP POST request bodies to external services via the RestClient adapter. The diagram labels them as «Payload (Request Body)» because they are serialized to JSON and delivered over HTTP.
 ## UserRegisteredEvent
 Published when a new user successfully registers. Sent to the Notification Service so it can send a welcome message to the new user.
 * userId : UUID
