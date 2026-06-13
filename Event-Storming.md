@@ -1,1 +1,54 @@
-Event Storming in a microservices context is a collaborative workshop technique used to identify and model business processes by focusing on domain events (important business actions or changes). It helps teams understand workflows, discover service boundaries, define interactions between microservices, and identify commands, aggregates, and business rules. Event Storming improves communication between business and technical teams and supports designing scalable, domain-driven microservice architectures.
+# Event Storming
+
+## Overview
+
+To further explore and refine the domain model of our Citizen-Based Road Condition Montoring
+<img width="1536" height="1024" alt="Event_Storming" src="https://github.com/user-attachments/assets/5493ca7b-4814-485d-a85d-39bb86835bec" />
+, we applied the Event Storming technique as part of Assignment 4. Event Storming is a collaborative Domain-Driven Design (DDD) method that helps identify the key business processes, commands, actors, aggregates, and domain events within the system.
+
+The purpose of this activity was to gain a shared understanding of the domain and to visualize how information flows between the different bounded contexts of the system.
+
+## Bounded Contexts
+
+The Event Storming model covers the following bounded contexts:
+
+1. Identity & Access Management
+2. Issue Reporting
+3. Maintenance Dispatch
+4. Notification
+5. Feedback Service
+
+These bounded contexts were previously identified during the strategic design phase and modeled in the context map.
+
+## Event Storming Process
+
+The model was created by identifying:
+
+* **Actors** responsible for initiating actions within the system.
+* **Commands** representing user or system intentions.
+* **Aggregates** representing the main domain objects affected by commands.
+* **Domain Events** representing important business events that have already occurred.
+
+Events were modeled in chronological order to illustrate the complete business workflow from issue creation to feedback collection.
+
+## Main Business Flow
+
+The process begins when a citizen registers and authenticates within the system. After authentication, the citizen can create and submit an issue report, including additional information such as photos, location details, and category selection.
+
+Once an issue has been submitted, the responsible authority reviews the report and assigns maintenance work. The maintenance team updates the issue status throughout the repair process and eventually resolves the reported issue.
+
+After resolution, the Notification Service informs the citizen about the outcome. Finally, the citizen can provide feedback regarding the completed maintenance work, which is processed and stored by the Feedback Service.
+
+## Benefits of Event Storming
+
+Applying Event Storming provided several advantages:
+
+* Improved understanding of the overall business workflow.
+* Identification of key domain events and business rules.
+* Better alignment between bounded contexts.
+* Validation of the domain model before implementation.
+* Support for tactical design and microservice decomposition.
+
+## Conclusion
+
+The Event Storming exercise helped the team establish a common understanding of the domain and verify the interactions between the identified bounded contexts. The resulting model serves as a foundation for the tactical design and implementation phases of the project.
