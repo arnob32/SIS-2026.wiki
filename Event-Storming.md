@@ -3,7 +3,6 @@
 ## Overview
 
 To further explore and refine the domain model of our Citizen-Based Road Condition Montoring
-<img width="1536" height="1024" alt="Event_Storming" src="https://github.com/user-attachments/assets/5493ca7b-4814-485d-a85d-39bb86835bec" />
 , we applied the Event Storming technique as part of Assignment 4. Event Storming is a collaborative Domain-Driven Design (DDD) method that helps identify the key business processes, commands, actors, aggregates, and domain events within the system.
 
 The purpose of this activity was to gain a shared understanding of the domain and to visualize how information flows between the different bounded contexts of the system.
@@ -52,3 +51,8 @@ Applying Event Storming provided several advantages:
 ## Conclusion
 
 The Event Storming exercise helped the team establish a common understanding of the domain and verify the interactions between the identified bounded contexts. The resulting model serves as a foundation for the tactical design and implementation phases of the project.
+
+<img width="1465" height="975" alt="Event_Storming" src="https://github.com/user-attachments/assets/1e2ace42-2c85-4abe-985b-e62daa3d1671" />
+
+
+
