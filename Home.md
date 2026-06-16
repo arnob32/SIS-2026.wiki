@@ -188,10 +188,6 @@ The solution is implemented using Spring Boot microservices. Each service owns i
 
 ---
 
-## Domain Storytelling
-
-(To be completed)
-
 ## Event Storming
 
 (To be completed)
