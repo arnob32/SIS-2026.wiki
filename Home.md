@@ -140,7 +140,7 @@ Tracks report status transitions.
 | Issue Reporting | Report creation, categorisation, location handling, media management |
 | Maintenance Dispatch | Review reports, prioritisation, assignment, status updates |
 | Notification | Email notifications and alerts |
-| Analytics | Dashboards, KPIs, statistical analysis |
+| FeedBack | The user comments on completing the issue |
 
 ### Context Map
 
@@ -159,7 +159,7 @@ The platform follows a microservice architecture aligned with the identified bou
 - Report Service
 - Maintenance Service
 - Notification Service
-- Analytics Service
+- FeedBack Service
 
 Each service is independently deployable and owns its own database.
 
@@ -174,7 +174,6 @@ Each service is independently deployable and owns its own database.
 | Java | Programming language |
 | Spring Boot | Microservice framework |
 | Spring Security | Authentication and authorization |
-| JWT | Token-based authentication |
 | PostgreSQL | Persistent storage |
 | Spring Data JPA | Database access |
 | Docker | Containerisation |
