@@ -190,3 +190,68 @@ The User Service exposes a REST API used by other microservices in the system. B
 
 
 <img width="1149" height="1369" alt="user_service_tactical" src="https://github.com/user-attachments/assets/27bee268-53a3-487e-ba62-390313db7df4" />
+
+## Tactical Design — Issue Reporting Service (Core Domain Context)
+
+### Overview
+The Issue Reporting Service is the Core Domain of the Road Condition Monitoring platform. It handles the creation, validation, categorisation, and media storage of road condition reports submitted by citizens. This context relies on the Identity and Access Management (IAM) context for user identification but maintains its own boundary to process the actual road issues.
+
+### Bounded Context Details
+* **Bounded Context:** Issue Reporting
+* **Subdomain Type:** Core Domain
+* **Position in Context Map:** Downstream (Customer) to IAM, Upstream (Publisher) to Notification & Maintenance.
+* **Communication:** Internal: in-process method calls · External: REST API (HTTP POST) for domain events.
+
+### Building Blocks
+
+#### 1. Aggregate Root — Report
+The central entity of this bounded context. It controls the entire lifecycle of a road condition report and ensures that all status transitions and attribute updates are valid.
+
+**Attributes:**
+* `reportId : UUID` — Unique identifier for the report.
+* `reporterId : ReporterId` — Value object referencing the citizen who reported the issue.
+* `title : String` — Short summary of the problem.
+* `description : String` — Detailed explanation.
+* `status : ReportStatus` — Current state in the lifecycle.
+* `location : Location` — Value object storing geographic coordinates.
+* `createdAt : LocalDateTime` & `updatedAt : LocalDateTime` — Timestamps.
+
+**Business Methods:**
+* `submit()` — Validates the initial report and prepares it for review.
+* `review()` — Marks the report as under review by an authority.
+* `assignPriority(level: Priority)` — Assigns an urgency level to the report.
+* `updateStatus(newStatus: ReportStatus)` — Transitions the report to a new state.
+* `resolve()` — Marks the issue as successfully fixed.
+
+#### 2. Entities
+* **Category:** Represents the classification of the road problem (e.g., Pothole, Broken Traffic Light).
+* **Photo:** Stores the URL or file path of the image evidence uploaded by the citizen.
+
+#### 3. Value Objects
+* **Location:** Immutable object containing latitude, longitude, and address.
+* **ReporterId:** Wraps the UUID provided by the IAM context to maintain domain isolation.
+* **ReportStatus:** Enumeration defining the lifecycle (`SUBMITTED`, `UNDER_REVIEW`, `IN_PROGRESS`, `RESOLVED`, `REJECTED`).
+* **Priority:** Enumeration defining the urgency (`HIGH`, `MEDIUM`, `LOW`).
+
+#### 4. Repository — ReportRepository
+* `save(report) : void` — Persists the aggregate.
+* `findById(id) : Report` — Retrieves a specific report.
+* `findByReporterId(id) : List<Report>` — Retrieves all reports submitted by a specific citizen.
+* `findByStatus(status) : List<Report>` — Used by authorities to filter incoming reports.
+
+#### 5. Service — ReportService
+Orchestrates the use cases by coordinating the aggregate, repository, and external adapters.
+* `submitReport(reporterId, title, desc, location, categoryId, photos) : Report`
+* `updateReportStatus(reportId, newStatus) : Report`
+* `categorizeReport(reportId, categoryId) : Report`
+
+#### 6. Adapter — ReportingRestClient
+The outbound adapter responsible for publishing domain events to external microservices.
+* `postReportSubmitted(event) : void`
+* `postReportStatusChanged(event) : void`
+
+#### 7. Domain Events (Payloads)
+* **ReportSubmittedEvent:** Triggered when a citizen successfully submits a report.
+* **ReportStatusChangedEvent:** Triggered when the report moves through its lifecycle, alerting other services (like Notification).
+
+<img width="1540" height="833" alt="final" src="https://github.com/user-attachments/assets/cbb7dc7d-b649-499f-a99a-d48c1c9dc889" />
