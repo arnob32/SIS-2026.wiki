@@ -83,7 +83,6 @@ Published when a new user successfully registers. Sent to the Notification Servi
 Published when an authority deactivates a user account. Sent to downstream services so they can revoke access for that user.
 * userId : UUID
 * occurredAt : LocalDateTime
-Tactical design wiki · MDCopyTactical Design — User Service (Identity & Access Management)
 
 Overview
 
