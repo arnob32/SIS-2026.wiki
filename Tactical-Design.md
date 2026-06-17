@@ -252,5 +252,5 @@ The outbound adapter responsible for publishing domain events to external micros
 * **ReportSubmittedEvent:** Triggered when a citizen successfully submits a report.
 * **ReportStatusChangedEvent:** Triggered when the report moves through its lifecycle, alerting other services (like Notification).
 
-<img width="1540" height="833" alt="final" src="https://github.com/user-attachments/assets/7868fb0c-33e9-470b-bcd5-b1067a582aeb" />
 
+<img width="1538" height="838" alt="finalplant" src="https://github.com/user-attachments/assets/03e3a33c-69f7-4252-a731-d6af4311d68f" />
