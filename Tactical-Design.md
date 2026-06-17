@@ -10,8 +10,7 @@ This context is responsible for managing three types of users: Citizens who repo
 Bounded Context: Identity and Access Management (IAM)
 Subdomain Type: Generic Subdomain
 Position in Context Map: Upstream — OHS / Published Language
-Owner: Helmi Zaki
-Port: 8083
+Port: 8082
 Database: H2 (file-based)
 Communication: Internal: in-process method calls · External: REST API (HTTP POST)
 
@@ -253,4 +252,5 @@ The outbound adapter responsible for publishing domain events to external micros
 * **ReportSubmittedEvent:** Triggered when a citizen successfully submits a report.
 * **ReportStatusChangedEvent:** Triggered when the report moves through its lifecycle, alerting other services (like Notification).
 
-<img width="1540" height="833" alt="final" src="https://github.com/user-attachments/assets/cbb7dc7d-b649-499f-a99a-d48c1c9dc889" />
+<img width="1150" height="1367" alt="Tactical_design (2)" src="https://github.com/user-attachments/assets/eb1f98c8-e315-495c-8938-4b84f0e658a9" />
+
