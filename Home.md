@@ -157,10 +157,11 @@ The platform follows a microservice architecture aligned with the identified bou
 
 - API Gateway
 - Identity Service
-- Report Service
+- Issue Report Service
 - Maintenance Service
 - Notification Service
 - FeedBack Service
+- MediaService
 
 Each service is independently deployable and owns its own database.
 
