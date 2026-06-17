@@ -141,6 +141,7 @@ Tracks report status transitions.
 | Maintenance Dispatch | Review reports, prioritisation, assignment, status updates |
 | Notification | Email notifications and alerts |
 | FeedBack | The user comments on completing the issue |
+| MediaService|The uploaded images media by the user |
 
 ### Context Map
 
