@@ -187,7 +187,7 @@ The User Service exposes a REST API used by other microservices in the system. B
 
 
 
-<img width="1149" height="1369" alt="user_service_tactical" src="https://github.com/user-attachments/assets/27bee268-53a3-487e-ba62-390313db7df4" />
+<img width="1150" height="1367" alt="Tactical_design (2)" src="https://github.com/user-attachments/assets/eb1f98c8-e315-495c-8938-4b84f0e658a9" />
 
 ## Tactical Design — Issue Reporting Service (Core Domain Context)
 
@@ -252,5 +252,4 @@ The outbound adapter responsible for publishing domain events to external micros
 * **ReportSubmittedEvent:** Triggered when a citizen successfully submits a report.
 * **ReportStatusChangedEvent:** Triggered when the report moves through its lifecycle, alerting other services (like Notification).
 
-<img width="1150" height="1367" alt="Tactical_design (2)" src="https://github.com/user-attachments/assets/eb1f98c8-e315-495c-8938-4b84f0e658a9" />
 
