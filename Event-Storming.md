@@ -16,6 +16,7 @@ The Event Storming model covers the following bounded contexts:
 3. Maintenance Dispatch
 4. Notification
 5. Feedback Service
+6. Media Service
 
 These bounded contexts were previously identified during the strategic design phase and modeled in the context map.
 
