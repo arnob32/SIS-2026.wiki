@@ -254,3 +254,31 @@ The outbound adapter responsible for publishing domain events to external micros
 
 
 <img width="1538" height="838" alt="finalplant" src="https://github.com/user-attachments/assets/03e3a33c-69f7-4252-a731-d6af4311d68f" />
+
+## IssueReport_Service API Documentation
+
+### 1. Create Report
+* **Endpoint:** `/api/reports`
+* **Method:** `POST`
+* **Content-Type:** `application/json`
+* **Payload:**
+    ```json
+    {
+      "reporterId": "UUID",
+      "title": "String",
+      "description": "String",
+      "location": "String (Optional)"
+    }
+    ```
+* **Success Response (201 Created):**
+    ```json
+    {
+      "reportId": "UUID",
+      "status": "SUBMITTED"
+    }
+    ```
+
+### Architectural Notes (Current State)
+* **Database:** PostgreSQL (`issue_reporting_db`). Table: `reports` (JPA Entity mapped).
+* **Security:** Spring Security is temporarily bypassed (`SecurityFilterChain` with CSRF disabled) for local Lab testing. Authentication logic will be delegated to the API Gateway.
+* **Local Testing UI:** Integrated locally via static `index.html` for rapid endpoint validation.
