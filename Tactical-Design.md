@@ -282,3 +282,35 @@ The outbound adapter responsible for publishing domain events to external micros
 * **Database:** PostgreSQL (`issue_reporting_db`). Table: `reports` (JPA Entity mapped).
 * **Security:** Spring Security is temporarily bypassed (`SecurityFilterChain` with CSRF disabled) for local Lab testing. Authentication logic will be delegated to the API Gateway.
 * **Local Testing UI:** Integrated locally via static `index.html` for rapid endpoint validation.
+
+
+--------------------------
+
+<img width="1300" height="1500" alt="Photo Management Context" src="https://github.com/user-attachments/assets/0fc63ca1-2f06-48e2-b8a2-1af29448958d" />
+
+## Tactical Design — Media Service (Photo Management Context)
+
+### Diagram
+The Media Service handles photo and file uploads, validation, storage, and metadata for road reports and work orders. It acts as a Supporting Subdomain providing media capabilities to Issue Reporting and Maintenance Dispatch contexts.
+
+
+### Bounded Context Details
+* **Bounded Context:** Media / Photo Management
+* **Subdomain Type:** Supporting Subdomain
+* **Communication:** Internal (in-process) · External (REST HTTP)
+
+
+### Building Blocks
+#### Aggregate Root: Photo
+* **Manages photo lifecycle with attributes:** `photoId`, `workOrderId`, `uploaderId`, `fileUrl`, `fileType`, `fileSize`, `uploadedAt`, etc.
+* **Key methods:** `upload()`, `validateFile()`, `remove()`.
+* **Value Objects:** `PhotoId`, `FileUrl`, `FileSize`, `WorkOrderRef`, `UploaderRef`
+* **Enum:** `FileType` (JPEG, PNG, WEBP)
+* **Repository:** `PhotoRepository` (find by ID, work order, uploader + save/delete)
+* **Service:** `MediaService` (upload, retrieve, remove, validate photos)
+* **Factory:** `PhotoFactory` (creates valid Photo aggregates)
+* **Adapter:** `RestClient` (calls User Service, Maintenance Dispatch Service, and sends notifications)
+* **Payloads:** `PhotoUploadedPayload`, `PhotoMetadata`
+
+
+
