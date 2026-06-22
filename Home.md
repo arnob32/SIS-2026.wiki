@@ -145,7 +145,7 @@ Tracks report status transitions.
 
 ### Context Map
 
-<img src="https://github.com/arnob32/SIS-2026/blob/main/wiki_images/context_map.png" />
+<img src="https://github.com/arnob32/dmsa-sose26-backDoor/blob/main/wiki_images/context_map_updated.png" />
 
 ---
 
