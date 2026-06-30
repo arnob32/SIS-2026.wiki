@@ -111,10 +111,6 @@ Examples:
 - Missing Signage
 - Damaged Guardrail
 
-**Photo** (Entity)
-
-Stores photo evidence attached to reports.
-
 **Notification** (Entity)
 
 Stores notification information and delivery status.
