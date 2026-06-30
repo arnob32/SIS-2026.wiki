@@ -210,6 +210,7 @@ The central entity of this bounded context. It controls the entire lifecycle of 
 * `reporterId : ReporterId` — Value object referencing the citizen who reported the issue.
 * `title : String` — Short summary of the problem.
 * `description : String` — Detailed explanation.
+* `photoURLs: List<String>
 * `status : ReportStatus` — Current state in the lifecycle.
 * `location : Location` — Value object storing geographic coordinates.
 * `createdAt : LocalDateTime` & `updatedAt : LocalDateTime` — Timestamps.
@@ -223,7 +224,7 @@ The central entity of this bounded context. It controls the entire lifecycle of 
 
 #### 2. Entities
 * **Category:** Represents the classification of the road problem (e.g., Pothole, Broken Traffic Light).
-* **Photo:** Stores the URL or file path of the image evidence uploaded by the citizen.
+
 
 #### 3. Value Objects
 * **Location:** Immutable object containing latitude, longitude, and address.
