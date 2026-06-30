@@ -38,9 +38,8 @@ The platform aims to improve road safety, reduce response times for infrastructu
 | FR-07 | View report status | Registered users can view the current status of their submitted reports (submitted, under review, in progress, resolved). Status changes are shown in the report detail view. | High | Citizen |
 | FR-08 | Submit feedback | After a report has been marked as resolved, the submitting citizen can provide a rating and comment on the quality of the resolution. | Medium | Citizen |
 | FR-09 | Receive status notifications | Users are automatically notified by email when the status of one of their reports changes. Users can opt out of notifications in their account settings. | Medium | Citizen, System |
-| FR-10 | Statistical analysis | The platform provides a dashboard for authorities showing aggregated statistics: reports by category, average resolution time, open vs. resolved ratio, and geographic distribution. | Medium | Authority, Administrator |
-| FR-11 | Manage report categories | Administrators can create, rename, and deactivate report categories. Deactivated categories remain linked to existing reports but are unavailable for new submissions. | Low | Administrator |
-| FR-12 | User account management | Administrators can view, deactivate, or delete user accounts. Deactivated accounts cannot log in but their submitted reports remain visible in the system. | Low | Administrator |
+| FR-10 | Manage report categories | Administrators can create, rename, and deactivate report categories. Deactivated categories remain linked to existing reports but are unavailable for new submissions. | Low | Administrator |
+| FR-11 | User account management | Administrators can view, deactivate, or delete user accounts. Deactivated accounts cannot log in but their submitted reports remain visible in the system. | Low | Administrator |
 
 ---
 
