@@ -155,20 +155,16 @@ Orchestrates all user-related business operations. It coordinates the repository
 * updateUser(id, name, phone, city) : User — Loads the user, calls updateInfo() on the aggregate, and saves the updated user.
 * deactivateUser(id) : void — Calls deactivate() on the aggregate, saves the updated user, and forwards the UserDeactivatedEvent to the RestClient.
 * deleteUser(id) : void — Permanently deletes a user from the database. Only the AUTHORITY role is allowed to call this operation.
-
-**### 5. Factory — ReportFactory**
-Encapsulates the complex creation logic of a new road condition report, ensuring that the aggregate root is always created in a valid state before it is persisted. 
-
 * `createReport(reporterId, title, description, location, photoUrls) : Report` — Validates the initial input, generates a unique `reportId`, sets the initial lifecycle status to `SUBMITTED`, records the `createdAt` timestamp, and returns a fully formed `Report` aggregate ready to be saved by the repository.
-**### 6. Factory — UserFactory**
+**### 5. Factory — UserFactory**
 Creates valid User aggregates with all required fields validated before the object is saved to the database. Keeping creation logic in a factory makes the aggregate root constructor clean and makes object creation reusable and testable.
 create(fullName, email, password, role) : User — Validates all input fields, hashes the password with BCrypt, and returns a ready-to-save User aggregate.
-**### 7. Adapter — RestClient**
+**### 6. Adapter — RestClient**
 The outbound communication adapter. It sends domain events to external microservices via synchronous HTTP POST calls. In the diagram, this is shown with dashed arrows — meaning REST API communication over HTTP
 * postUserRegistered(event) : void — Sends the UserRegisteredEvent as a JSON request body to POST /api/users/registered on the Notification Service.
 * postUserDeactivated(event) : void — Sends the UserDeactivatedEvent as a JSON request body to POST /api/users/deactivated on the Notification Service.
 
-**8. Domain Events (Payloads)**
+**7. Domain Events (Payloads)**
 Domain events are published when something significant happens inside the User Service. They are sent as HTTP POST request bodies to external services via the RestClient adapter. The diagram labels them as «Payload (Request Body)» because they are serialized to JSON and delivered over HTTP.
 
 **UserRegisteredEvent**
@@ -243,18 +239,23 @@ The central entity of this bounded context. It controls the entire lifecycle of 
 * `findByReporterId(id) : List<Report>` — Retrieves all reports submitted by a specific citizen.
 * `findByStatus(status) : List<Report>` — Used by authorities to filter incoming reports.
 
-#### 5. Service — ReportService
+#### 5. Factory — ReportFactory
+Encapsulates the complex creation logic of a new road condition report, ensuring that the aggregate root is always created in a valid state before it is persisted. 
+
+* `createReport(reporterId, title, description, location, photoUrls) : Report` — Validates the initial input, generates a unique `reportId`, sets the initial lifecycle status to `SUBMITTED`, records the `createdAt` timestamp, and returns a fully formed `Report` aggregate ready to be saved by the repository.
+
+#### 6. Service — ReportService
 Orchestrates the use cases by coordinating the aggregate, repository, and external adapters.
 * `submitReport(reporterId, title, desc, location, categoryId, photos) : Report`
 * `updateReportStatus(reportId, newStatus) : Report`
 * `categorizeReport(reportId, categoryId) : Report`
 
-#### 6. Adapter — ReportingRestClient
+#### 7. Adapter — ReportingRestClient
 The outbound adapter responsible for publishing domain events to external microservices.
 * `postReportSubmitted(event) : void`
 * `postReportStatusChanged(event) : void`
 
-#### 7. Domain Events (Payloads)
+#### 8. Domain Events (Payloads)
 * **ReportSubmittedEvent:** Triggered when a citizen successfully submits a report.
 * **ReportStatusChangedEvent:** Triggered when the report moves through its lifecycle, alerting other services (like Notification).
 
