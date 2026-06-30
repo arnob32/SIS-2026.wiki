@@ -104,7 +104,7 @@ Attributes:
 
 **PhotoURL** (Value Object)
 
-A string reference to fix the media file stored in the Media Service.
+/nA string reference to fix the media file stored in the Media Service.
 
 
 **Category** (Entity)
