@@ -211,7 +211,7 @@ The central entity of this bounded context. It controls the entire lifecycle of 
 * `reporterId : ReporterId` — Value object referencing the citizen who reported the issue.
 * `title : String` — Short summary of the problem.
 * `description : String` — Detailed explanation.
-* `photoURLs: List<String>
+* `photoURLs: List<String>`
 * `status : ReportStatus` — Current state in the lifecycle.
 * `location : Location` — Value object storing geographic coordinates.
 * `createdAt : LocalDateTime` & `updatedAt : LocalDateTime` — Timestamps.
