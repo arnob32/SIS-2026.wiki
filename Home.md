@@ -102,7 +102,7 @@ Attributes:
 - city
 - postalCode
 
-**PhotoURL** (Value Object)
+**PhotoMetadata** (Value Object)
 
 A string reference to the media file stored in the Media Service.
 
