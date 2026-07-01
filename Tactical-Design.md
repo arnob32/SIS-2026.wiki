@@ -155,7 +155,6 @@ Orchestrates all user-related business operations. It coordinates the repository
 * updateUser(id, name, phone, city) : User — Loads the user, calls updateInfo() on the aggregate, and saves the updated user.
 * deactivateUser(id) : void — Calls deactivate() on the aggregate, saves the updated user, and forwards the UserDeactivatedEvent to the RestClient.
 * deleteUser(id) : void — Permanently deletes a user from the database. Only the AUTHORITY role is allowed to call this operation.
-* `createReport(reporterId, title, description, location, photoUrls) : Report` — Validates the initial input, generates a unique `reportId`, sets the initial lifecycle status to `SUBMITTED`, records the `createdAt` timestamp, and returns a fully formed `Report` aggregate ready to be saved by the repository.
 **### 5. Factory — UserFactory**
 Creates valid User aggregates with all required fields validated before the object is saved to the database. Keeping creation logic in a factory makes the aggregate root constructor clean and makes object creation reusable and testable.
 create(fullName, email, password, role) : User — Validates all input fields, hashes the password with BCrypt, and returns a ready-to-save User aggregate.
