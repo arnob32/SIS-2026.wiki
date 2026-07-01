@@ -6,8 +6,8 @@ Instead of a monolithic data model, the system is divided into **Bounded Context
 2. **Issue Reporting Context (Core Domain):** Handles the creation, validation, categorisation, and media storage of road condition reports.
 3. **Maintenance Dispatch Context (Core Domain):** Responsible for taking verified reports and assigning them to workforce teams, tracking the physical repair progress.
 4. **Notification Context (Generic Subdomain):** Sends emails and alerts based on domain events.
-5. **Analytics Context (Generic Subdomain):** Aggregates data for dashboards.
-
+5. **Media / Photo Context: ** 
+6. **Feedback & Rating Context: ** 
 ---
 
 ### Context Map (Vernon's Notation)
