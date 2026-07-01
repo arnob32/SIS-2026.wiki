@@ -6,19 +6,15 @@ The Citizen-based Road Condition Monitoring platform enables citizens to report 
 
 The platform aims to improve road safety, reduce response times for infrastructure maintenance, and increase citizen participation in public infrastructure management.
 
-### Patterns and Technologies
+### Patterns and Architectural Styles
 
 - Microservice Architecture
 - Domain-Driven Design (DDD)
 - API Gateway Pattern
-- RESTful APIs
-- Spring Boot
-- Spring Security + JWT
-- Spring Data JPA
-- PostgreSQL
-- Docker & Docker Compose
-- Spring Cloud Gateway
-- Eureka Service Discovery
+- Event-Driven Architecture (Publisher/Subscriber)
+- Service Discovery
+- Centralized Configuration
+- Circuit Breaker Pattern
 
 ---
 
@@ -173,15 +169,17 @@ Each service is independently deployable and owns its own database.
 
 | Technology | Purpose |
 |------------|----------|
-| Java | Programming language |
+| Java | Core Programming language |
 | Spring Boot | Microservice framework |
-| Spring Security | Authentication and authorization |
-| PostgreSQL | Persistent storage |
-| Spring Data JPA | Database access |
-| Docker | Containerisation |
-| Docker Compose | Local orchestration |
-| Eureka | Service discovery |
+| Spring Security + JWT | Authentication and authorization |
+| Spring Data JPA | Database access / ORM |
+| PostgreSQL | Persistent relational storage |
+| Docker & Docker Compose | Containerisation and local orchestration |
 | Spring Cloud Gateway | API Gateway |
+| Netflix Eureka | Service Discovery implementation |
+| Spring Cloud Config | Centralized Configuration implementation |
+| Resilience4j | Circuit Breaker implementation |
+
 
 ### Solution Architecture
 
