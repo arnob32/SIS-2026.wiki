@@ -100,8 +100,7 @@ Attributes:
 
 **PhotoMetadata** (Value Object)
 
-A string reference to the media file stored in the Media Service.
-
+Contains the string reference (URL) to the media file stored in the Media Service, along with associated image data (e.g., file format, upload timestamp, or file size).
 
 **Category** (Entity)
 
@@ -186,11 +185,3 @@ Each service is independently deployable and owns its own database.
 The solution is implemented using Spring Boot microservices. Each service owns its own PostgreSQL database and communicates through REST APIs. Authentication is handled using JWT tokens, while Eureka provides service discovery and Spring Cloud Gateway acts as the single entry point for clients.
 
 ---
-
-## Event Storming
-
-(To be completed)
-
-## Tactical Design
-
-(To be completed)
